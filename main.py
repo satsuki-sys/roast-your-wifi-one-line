@@ -8,8 +8,8 @@ on every run. Python 3 standard library only, no network access.
 import os
 
 LINE = (
-    "My Wi-Fi has full bars and the loyalty of a cat: "
-    "it vanishes the second I need it, then strolls back like nothing happened."
+    "My Wi-Fi shows full bars and the loyalty of a cat: "
+    "gone the second I need it, back like nothing happened."
 )
 
 
